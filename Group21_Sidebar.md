@@ -12,7 +12,7 @@
 
 <details><summary> 1주차</summary>
 
-- [201026_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/10%EC%9B%94-26%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
+- [201026_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum_201026)
 
 - [201027_화](https://github.com/boostcamp-2020/IssueTracker-21/wiki/10%EC%9B%94-27%EC%9D%BC-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%EC%8A%A4%ED%81%AC%EB%9F%BC)
 
