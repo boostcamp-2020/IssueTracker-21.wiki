@@ -12,9 +12,9 @@
 
 <details><summary> 1주차</summary>
 
-- [201026_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum_201026)
+- [201026_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201026)
 
-- [201027_화](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum_201027)
+- [201027_화](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201027)
 
 </details>
 
