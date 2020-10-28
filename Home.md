@@ -37,7 +37,7 @@
 ## 👨‍👨‍👧‍👦 데일리 스크럼
 | 데일리 스크럼 | 월 | 화 | 수 | 목 | 금 |
 | ----- |:------:| ------ | ------ |:------:| ------ |
-| 1주차 | [10/26](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201026) | [10/27](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201027) | [10/28](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201028) | [10/29](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201029) | [10/30](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201030) |
-| 2주차 | [11/02](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201102) | [11/03](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201103) | [11/04](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201104) | [11/05](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201105) | [11/06](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201106) |
-| 3주차 | [11/09](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201109) | [11/10](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201110) | [11/11](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201111) | [11/12](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201112) | [11/13](boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201113) |
+| 1주차 | [10/26](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201026) | [10/27](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201027) | [10/28](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201028) | [10/29](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201029) | [10/30](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201030) |
+| 2주차 | [11/02](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201102) | [11/03](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201103) | [11/04](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201104) | [11/05](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201105) | [11/06](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201106) |
+| 3주차 | [11/09](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201109) | [11/10](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201110) | [11/11](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201111) | [11/12](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201112) | [11/13](/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201113) |
 
