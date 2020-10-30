@@ -36,7 +36,7 @@
 
 ### 회고록
 
-- [201030_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/201030_1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/201030_1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ### 👥 그라운드 룰
 
