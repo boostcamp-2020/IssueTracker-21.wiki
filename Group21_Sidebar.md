@@ -20,6 +20,8 @@
 
 - [201029_목](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201029)
 
+- [201030_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201030)
+
 </details>
 
 <details><summary> 2주차</summary>
