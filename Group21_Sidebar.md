@@ -26,7 +26,8 @@
 
 <details><summary> 2주차</summary>
 
-- [201102_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201102)
+- [201102_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201102)
+- [201103_화](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201103)
 
 </details>
 
