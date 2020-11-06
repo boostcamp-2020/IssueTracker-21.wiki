@@ -50,6 +50,7 @@
 ### :notebook: 회고록
 
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/201030_1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/2011106_2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ### 👥 그라운드 룰
