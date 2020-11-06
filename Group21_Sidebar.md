@@ -34,6 +34,8 @@
 
 - [201105_목](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201105)
 
+- [201106_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201106)
+
 </details>
 
 <details><summary> 3주차</summary>
