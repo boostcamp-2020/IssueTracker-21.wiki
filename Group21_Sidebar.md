@@ -41,12 +41,14 @@
 
 ### :frowning_person::frowning_man: 피어 세션
 
-- [201030_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-20%EC%A1%B0-&-21%EC%A1%B0-%F0%9F%8C%BF%5D)
+- [1주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-20%EC%A1%B0-&-21%EC%A1%B0-%F0%9F%8C%BF%5D)
+
+- [2주차]()
 
 ### :notebook: 회고록
 
 - [1주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/201030_1%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
-- [2주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B1%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-20%EC%A1%B0-&-23%EC%A1%B0-%F0%9F%8C%BF%5D)
+- [2주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/2011106_2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
 ### 👥 그라운드 룰
 
