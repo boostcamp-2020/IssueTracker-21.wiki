@@ -39,6 +39,9 @@
 </details>
 
 <details><summary> 3주차</summary>
+
+- [201109_월](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201109)
+
 </details>
 
 ### :frowning_person::frowning_man: 피어 세션
