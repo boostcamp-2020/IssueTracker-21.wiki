@@ -46,6 +46,8 @@
 
 - [201111_수](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201111)
 
+- [201112_금](https://github.com/boostcamp-2020/IssueTracker-21/wiki/DailyScrum-201112)
+
 </details>
 
 ### :frowning_person::frowning_man: 피어 세션
