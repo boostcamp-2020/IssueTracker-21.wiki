@@ -58,7 +58,9 @@
 
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B2%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-20%EC%A1%B0-&-23%EC%A1%B0-%F0%9F%8C%BF%5D)
 
-- [3주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-21%EC%A1%B0-&-35%EC%A1%B0-%F0%9F%8C%BF%5D)
+- [3주차 - 1](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-21%EC%A1%B0-&-35%EC%A1%B0-%F0%9F%8C%BF%5D)
+
+- [3주차 - 2](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%5B3%EC%A3%BC%EC%B0%A8-%ED%94%BC%EC%96%B4-%EC%84%B8%EC%85%98:-21%EC%A1%B0-&-33%EC%A1%B0-%F0%9F%8C%BF%5D)
 
 ### :notebook: 회고록
 
