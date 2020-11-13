@@ -68,6 +68,8 @@
 
 - [2주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/2011106_2%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
 
+- [3주차](https://github.com/boostcamp-2020/IssueTracker-21/wiki/201113_3%EC%A3%BC%EC%B0%A8-%ED%9A%8C%EA%B3%A0)
+
 ### 👥 그라운드 룰
 
 - [일반](https://github.com/boostcamp-2020/IssueTracker-21/wiki/%EA%B7%B8%EB%9D%BC%EC%9A%B4%EB%93%9C-%EB%A3%B0)
